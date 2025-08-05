@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://readme-hero.vercel.app/api?title=Sushmitha%20K&subtitle=Content%20Writer%20%7C%20Technical%20Writer%20%7C%20AI-ready%20Thinker&fontSize=24&fontWeight=700&textColor=ffffff&bgColor=%23004269" alt="Banner"/>
-</p>
 
 ---
 
